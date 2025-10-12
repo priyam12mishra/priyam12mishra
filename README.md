@@ -65,10 +65,10 @@
 
 ## 📌 Featured Projects
 
-🔗 [**Fake Social Media Account Detection**](https://github.com/priyam12mishra/finalguvipriyamsgroup)  
+🔗 [**Fake Social Media Account Detection**](https://github.com/prince12raj/finalguviprincegroup)  
 > Detects fake accounts using behavioral analysis, ML models, Flask API, React UI, and blockchain-secured logs.
 
-🔗 [**Online Voting System**](https://github.com/priyam12mishra/finalguvipriyamsgroup)  
+🔗 [**Online Voting System**](https://github.com/prince12raj/finalguviprincegroup)  
 > A secure, real-time voting system with authentication, built using HTML, CSS, JS, and MySQL.
 
 ---
